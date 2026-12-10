@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>צפייה מרובה – ערוצים בשידור חי</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="multiview.css">
+</head>
+<body>
+<header class="bar">
+  <div class="line">
+    <h1>צפייה מרובה</h1>
+    <div class="seg" role="group" aria-label="מצב קול">
+      <button id="mSolo">רק הראשי נשמע</button>
+      <button id="mMix">כולם יחד</button>
+    </div>
+    <label class="lbl" id="duckBox" title="בכמה אחוזים מהעוצמה שלהם יישמעו שאר הערוצים כשיש ערוץ ראשי">
+      שאר הערוצים כשיש ראשי <input type="range" id="duck" min="0" max="100" step="5"><span class="pct" id="duckV"></span>
+    </label>
+    <button class="btn" id="muteAll">השתק הכול <span class="k">0</span></button>
+    <span class="sep"></span>
+    <button class="btn" id="lay"></button>
+    <button class="btn" id="clean">מסך נקי <span class="k">H</span></button>
+    <button class="btn" id="fs">מסך מלא <span class="k">F</span></button>
+    <button class="btn" id="set">הגדרות</button>
+  </div>
+  <div class="line" id="mixer" aria-label="עוצמה לכל ערוץ"></div>
+</header>
+
+<main class="grid" id="grid"></main>
+
+<button class="btn peek" id="peek">הצג סרגל <span class="k">H</span></button>
+
+<div class="ov" id="ov" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dt">
+    <h2 id="dt">הגדרות ערוצים</h2>
+    <p class="hint">אם ערוץ לא נפתח, הדבק כאן קישור לשידור החי שלו ביוטיוב (למשל youtube.com/watch?v=… או youtube.com/live/…) או מזהה ערוץ שמתחיל ב־UC. אפשר גם להסתיר ערוצים.</p>
+    <div id="rows"></div>
+    <div class="dacts">
+      <button class="btn pri" id="sv">שמור</button>
+      <button class="btn" id="cx">ביטול</button>
+      <span style="flex:1"></span>
+      <button class="btn" id="rs">החזר לברירת מחדל</button>
+    </div>
+    <p class="keys">מקשים: 1–5 בחירת ערוץ ראשי (לחיצה נוספת מבטלת) · חץ למעלה/למטה עוצמת הראשי · M החלפת מצב קול · 0 השתק הכול · L תצוגה · H מסך נקי · F מסך מלא</p>
+    <p class="cr">נבנה ע״י איצקו</p>
+  </div>
+</div>
+
+<script src="multiview.js"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>
