@@ -112,5 +112,18 @@
     "site": "https://luach-sport.github.io/tfilati/",
     "apk": "https://github.com/luach-sport/tfilati/releases/latest/download/tfilati.apk",
     "share": "היי! אני משתמש באפליקציה תפילתי. עוקבים בה אחרי התפילות של השבוע, כמה במניין וכמה בסך הכול, עם תזכורות. עובדת בלי אינטרנט. אשמח מאוד לשתף אותך:"
+  },
+  {
+    "id": "vitrina",
+    "name": "Vitrina",
+    "slogan": "מסך הפרסומות של החנות, בשליטה מהטלפון",
+    "short": "מחשב ישן ומסך הופכים לוויטרינה דיגיטלית: תמונות וסרטונים בלולאה, 20 מסגרות, פס מבצעים וכיבוי אוטומטי בשבת. הכל מהטלפון.",
+    "offline": "המסך בחנות ממשיך להציג גם כשהאינטרנט נופל",
+    "color": "#151A3D",
+    "shot": "content",
+    "repo": "luach-sport/vitrina",
+    "site": "https://luach-sport.github.io/vitrina/",
+    "apk": "https://github.com/luach-sport/vitrina/releases/latest/download/vitrina.apk",
+    "share": "היי! אני משתמש ב-Vitrina, מסך פרסומות לחנות שמנהלים מהטלפון: תמונות וסרטונים של מבצעים, מסגרות מעוצבות, פס טקסט רץ וכיבוי אוטומטי בשבת. חינם. אשמח מאוד לשתף אותך:"
   }
 ]
