@@ -8,6 +8,7 @@
 
 | אפליקציה | אתר |
 |---|---|
+| פינג | https://luach-sport.github.io/ping/ |
 | Glow | https://luach-sport.github.io/glow/ |
 | מעשרותי | https://luach-sport.github.io/maasroti/ |
 | חיברתי | https://luach-sport.github.io/chibarti/ |
